@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0x25A4EA1BF539b42f4Af1AC7Af8d23B601573ef20",
+  "network": "Core2 Testnet",
+  "chainId": 1114,
+  "rpcUrl": "https://rpc.test2.btcs.network",
+  "explorerUrl": "https://scan.test2.btcs.network/address/0x25A4EA1BF539b42f4Af1AC7Af8d23B601573ef20",
+  "deployedAt": "2025-08-15T01:23:48.622Z",
+  "txHash": "0x4cfe89d803d50f4d4fc47a33d5ac45a36ed25fdbbdd116063751928b4c2c9443"
+}
